@@ -1,0 +1,13 @@
+network: { name: sepolia, rpc_url: ${RPC_URL}, chain_id: 11155111 }
+strategy: balanced
+wallets: [${PRIVATE_KEY}]
+tasks:
+  - kind: mint_erc721
+    contract_address: "0x65426f3c04e85936b0f875510d045b413134186a"
+    mode: "abi"
+    abi_path: "data/Mocked721_publicMint.abi.json"
+    method_name: "publicMint"
+    args: [1]
+    value_wei: "0"
+    wait_receipt: true
+    rate_limit_sec: 2

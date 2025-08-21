@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airdrop-farming-bot"
+version = "0.2.1"
+description = "Playbook-driven EVM automation bot (swap / NFT mint / approve+stake / bridge / Stargate) with dry-run and anti-sybil strategies."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Your Name"}]
+license = {text = "MIT"}
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["bot*"]

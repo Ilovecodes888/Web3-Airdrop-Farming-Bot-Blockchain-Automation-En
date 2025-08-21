@@ -1,0 +1,12 @@
+network: { name: sepolia, rpc_url: ${RPC_URL}, chain_id: 11155111 }
+strategy: balanced
+wallets: [${PRIVATE_KEY}]
+tasks:
+  - kind: stargate_v2_send
+    stargate_contract: "0x4985b8fcEA3659FD801a5b857dA1D00e985863F0"  # Sepolia StargatePoolUSDC
+    dst_eid: 40232                 # Optimism Sepolia endpointID
+    amount_units: 5.0
+    receiver: "${WALLET}"
+    mode: "taxi"
+    wait_receipt: true
+    rate_limit_sec: 2
